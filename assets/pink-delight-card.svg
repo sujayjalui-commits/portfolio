@@ -1,0 +1,31 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" rx="28" fill="#FFF8FA"/>
+  <rect x="42" y="42" width="1116" height="591" rx="30" fill="#FFFDFE" stroke="#F4DDE6"/>
+  <rect x="78" y="78" width="1044" height="76" rx="20" fill="#FFFFFF" stroke="#F7E4EB"/>
+  <rect x="112" y="102" width="210" height="26" rx="10" fill="#FAD7E2"/>
+  <rect x="356" y="102" width="118" height="26" rx="10" fill="#FFF1F5"/>
+  <rect x="492" y="102" width="118" height="26" rx="10" fill="#FFF1F5"/>
+  <rect x="628" y="102" width="118" height="26" rx="10" fill="#FFF1F5"/>
+  <rect x="78" y="186" width="472" height="390" rx="28" fill="url(#paint0_linear)"/>
+  <rect x="580" y="186" width="542" height="390" rx="28" fill="#FFFFFF" stroke="#F7E4EB"/>
+  <ellipse cx="308" cy="454" rx="138" ry="40" fill="#E9C0CC"/>
+  <ellipse cx="308" cy="420" rx="154" ry="52" fill="#F7D6DE"/>
+  <ellipse cx="308" cy="376" rx="130" ry="40" fill="#FBE2E9"/>
+  <path d="M192 362C214 314 251 286 308 286C365 286 406 314 425 362" fill="#FFD8E4"/>
+  <path d="M232 282C244 250 275 228 308 228C341 228 370 247 384 282" fill="#F6A8BE"/>
+  <circle cx="264" cy="280" r="12" fill="#FFFFFF"/>
+  <circle cx="308" cy="254" r="12" fill="#FFFFFF"/>
+  <circle cx="352" cy="280" r="12" fill="#FFFFFF"/>
+  <rect x="620" y="224" width="212" height="26" rx="10" fill="#FAD7E2"/>
+  <rect x="620" y="272" width="388" height="18" rx="9" fill="#FFF1F5"/>
+  <rect x="620" y="308" width="346" height="18" rx="9" fill="#FFF1F5"/>
+  <rect x="620" y="372" width="166" height="46" rx="18" fill="#F48BAA"/>
+  <rect x="810" y="372" width="166" height="46" rx="18" fill="#FFF1F5"/>
+  <rect x="620" y="454" width="442" height="82" rx="22" fill="#FFF6F8"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="314" y1="186" x2="314" y2="576" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0F5"/>
+      <stop offset="1" stop-color="#FFDDE8"/>
+    </linearGradient>
+  </defs>
+</svg>
